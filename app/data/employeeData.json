@@ -1,0 +1,272 @@
+[
+    {
+      "name": "John",
+      "department": "IT",
+      "salary": 50000,
+      "age": 28,
+      "city": "Kolkata",
+      "joiningDate": "2024-01-15",
+      "status": "Active"
+    },
+    {
+      "name": "Amit",
+      "department": "HR",
+      "salary": 42000,
+      "age": 32,
+      "city": "Delhi",
+      "joiningDate": "2023-03-10",
+      "status": "Active"
+    },
+    {
+      "name": "Sara",
+      "department": "Finance",
+      "salary": 75000,
+      "age": 35,
+      "city": "Mumbai",
+      "joiningDate": "2022-06-18",
+      "status": "Inactive"
+    },
+    {
+      "name": "Rohit",
+      "department": "IT",
+      "salary": 68000,
+      "age": 26,
+      "city": "Bangalore",
+      "joiningDate": "2024-02-11",
+      "status": "Active"
+    },
+    {
+      "name": "Neha",
+      "department": "Sales",
+      "salary": 55000,
+      "age": 29,
+      "city": "Pune",
+      "joiningDate": "2021-09-05",
+      "status": "Active"
+    },
+    {
+      "name": "Karan",
+      "department": "Marketing",
+      "salary": 62000,
+      "age": 31,
+      "city": "Chennai",
+      "joiningDate": "2020-11-20",
+      "status": "Inactive"
+    },
+    {
+      "name": "Pooja",
+      "department": "IT",
+      "salary": 85000,
+      "age": 32,
+      "city": "Kolkata",
+      "joiningDate": "2022-05-14",
+      "status": "Active"
+    },
+    {
+      "name": "Vikram",
+      "department": "Finance",
+      "salary": 72000,
+      "age": 34,
+      "city": "Delhi",
+      "joiningDate": "2021-06-10",
+      "status": "Active"
+    },
+    {
+      "name": "Ayesha",
+      "department": "HR",
+      "salary": 38000,
+      "age": 25,
+      "city": "Mumbai",
+      "joiningDate": "2023-01-08",
+      "status": "Active"
+    },
+    {
+      "name": "Rahul",
+      "department": "Sales",
+      "salary": 48000,
+      "age": 27,
+      "city": "Bangalore",
+      "joiningDate": "2024-04-22",
+      "status": "Inactive"
+    },
+    {
+      "name": "Sneha",
+      "department": "IT",
+      "salary": 91000,
+      "age": 30,
+      "city": "Pune",
+      "joiningDate": "2022-09-15",
+      "status": "Active"
+    },
+    {
+      "name": "Ankit",
+      "department": "DevOps",
+      "salary": 80000,
+      "age": 33,
+      "city": "Chennai",
+      "joiningDate": "2021-12-01",
+      "status": "Active"
+    },
+    {
+      "name": "Megha",
+      "department": "Marketing",
+      "salary": 45000,
+      "age": 26,
+      "city": "Kolkata",
+      "joiningDate": "2023-07-19",
+      "status": "Active"
+    },
+    {
+      "name": "Deepak",
+      "department": "IT",
+      "salary": 60000,
+      "age": 28,
+      "city": "Delhi",
+      "joiningDate": "2024-03-25",
+      "status": "Inactive"
+    },
+    {
+      "name": "Isha",
+      "department": "HR",
+      "salary": 52000,
+      "age": 29,
+      "city": "Mumbai",
+      "joiningDate": "2022-10-10",
+      "status": "Active"
+    },
+    {
+      "name": "Suresh",
+      "department": "Finance",
+      "salary": 69000,
+      "age": 36,
+      "city": "Bangalore",
+      "joiningDate": "2021-04-14",
+      "status": "Active"
+    },
+    {
+      "name": "Tanya",
+      "department": "IT",
+      "salary": 47000,
+      "age": 24,
+      "city": "Kolkata",
+      "joiningDate": "2024-05-01",
+      "status": "Active"
+    },
+    {
+      "name": "Manish",
+      "department": "Sales",
+      "salary": 56000,
+      "age": 31,
+      "city": "Delhi",
+      "joiningDate": "2020-08-20",
+      "status": "Inactive"
+    },
+    {
+      "name": "Divya",
+      "department": "Marketing",
+      "salary": 61000,
+      "age": 27,
+      "city": "Pune",
+      "joiningDate": "2023-02-14",
+      "status": "Active"
+    },
+    {
+      "name": "Harsh",
+      "department": "DevOps",
+      "salary": 88000,
+      "age": 30,
+      "city": "Mumbai",
+      "joiningDate": "2022-11-11",
+      "status": "Active"
+    },
+    {
+      "name": "Priya",
+      "department": "IT",
+      "salary": 53000,
+      "age": 29,
+      "city": "Chennai",
+      "joiningDate": "2024-01-30",
+      "status": "Active"
+    },
+    {
+      "name": "Arjun",
+      "department": "HR",
+      "salary": 41000,
+      "age": 28,
+      "city": "Kolkata",
+      "joiningDate": "2023-06-18",
+      "status": "Inactive"
+    },
+    {
+      "name": "Komal",
+      "department": "Finance",
+      "salary": 78000,
+      "age": 34,
+      "city": "Delhi",
+      "joiningDate": "2021-05-12",
+      "status": "Active"
+    },
+    {
+      "name": "Nikhil",
+      "department": "IT",
+      "salary": 99000,
+      "age": 33,
+      "city": "Bangalore",
+      "joiningDate": "2022-03-09",
+      "status": "Active"
+    },
+    {
+      "name": "Ritu",
+      "department": "Sales",
+      "salary": 49000,
+      "age": 26,
+      "city": "Mumbai",
+      "joiningDate": "2023-09-21",
+      "status": "Active"
+    },
+    {
+      "name": "Sanjay",
+      "department": "DevOps",
+      "salary": 86000,
+      "age": 32,
+      "city": "Pune",
+      "joiningDate": "2021-07-07",
+      "status": "Inactive"
+    },
+    {
+      "name": "Ananya",
+      "department": "Marketing",
+      "salary": 57000,
+      "age": 28,
+      "city": "Kolkata",
+      "joiningDate": "2024-02-28",
+      "status": "Active"
+    },
+    {
+      "name": "Vivek",
+      "department": "HR",
+      "salary": 43000,
+      "age": 30,
+      "city": "Delhi",
+      "joiningDate": "2023-11-19",
+      "status": "Active"
+    },
+    {
+      "name": "Simran",
+      "department": "Finance",
+      "salary": 82000,
+      "age": 35,
+      "city": "Bangalore",
+      "joiningDate": "2022-01-25",
+      "status": "Active"
+    },
+    {
+      "name": "Yash",
+      "department": "IT",
+      "salary": 71000,
+      "age": 27,
+      "city": "Mumbai",
+      "joiningDate": "2024-06-05",
+      "status": "Active"
+    }
+  ]
